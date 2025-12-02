@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OkWow - All In One Rewards Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .glow-text {
+            text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88, 0 0 30px #00ff88, 0 0 40px #00ff88;
+            animation: pulse-glow 2s ease-in-out infinite alternate;
+        }
+
+        .glow-text-blue {
+            text-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff, 0 0 30px #00bfff, 0 0 40px #00bfff;
+            animation: pulse-glow-blue 2s ease-in-out infinite alternate;
+        }
+
+        .glow-text-purple {
+            text-shadow: 0 0 10px #9d4edd, 0 0 20px #9d4edd, 0 0 30px #9d4edd, 0 0 40px #9d4edd;
+            animation: pulse-glow-purple 2s ease-in-out infinite alternate;
+        }
+
+        .glow-text-orange {
+            text-shadow: 0 0 10px #ff6b35, 0 0 20px #ff6b35, 0 0 30px #ff6b35, 0 0 40px #ff6b35;
+            animation: pulse-glow-orange 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulse-glow {
+            from { text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88, 0 0 30px #00ff88; }
+            to { text-shadow: 0 0 20px #00ff88, 0 0 30px #00ff88, 0 0 40px #00ff88, 0 0 50px #00ff88; }
+        }
+
+        @keyframes pulse-glow-blue {
+            from { text-shadow: 0 0 10px #00bfff, 0 0 20px #00bfff, 0 0 30px #00bfff; }
+            to { text-shadow: 0 0 20px #00bfff, 0 0 30px #00bfff, 0 0 40px #00bfff, 0 0 50px #00bfff; }
+        }
+
+        @keyframes pulse-glow-purple {
+            from { text-shadow: 0 0 10px #9d4edd, 0 0 20px #9d4edd, 0 0 30px #9d4edd; }
+            to { text-shadow: 0 0 20px #9d4edd, 0 0 30px #9d4edd, 0 0 40px #9d4edd, 0 0 50px #9d4edd; }
+        }
+
+        @keyframes pulse-glow-orange {
+            from { text-shadow: 0 0 10px #ff6b35, 0 0 20px #ff6b35, 0 0 30px #ff6b35; }
+            to { text-shadow: 0 0 20px #ff6b35, 0 0 30px #ff6b35, 0 0 40px #ff6b35, 0 0 50px #ff6b35; }
+        }
+
+        .neon-border {
+            border: 2px solid #00ff88;
+            box-shadow: 0 0 20px #00ff88, inset 0 0 20px rgba(0, 255, 136, 0.1);
+            animation: border-pulse 2s ease-in-out infinite alternate;
+        }
+
+        .neon-border-blue {
+            border: 2px solid #00bfff;
+            box-shadow: 0 0 20px #00bfff, inset 0 0 20px rgba(0, 191, 255, 0.1);
+        }
+
+        .neon-border-purple {
+            border: 2px solid #9d4edd;
+            box-shadow: 0 0 20px #9d4edd, inset 0 0 20px rgba(157, 78, 221, 0.1);
+        }
+
+        .neon-border-orange {
+            border: 2px solid #ff6b35;
+            box-shadow: 0 0 20px #ff6b35, inset 0 0 20px rgba(255, 107, 53, 0.1);
+        }
+
+        @keyframes border-pulse {
+            from { box-shadow: 0 0 20px #00ff88, inset 0 0 20px rgba(0, 255, 136, 0.1); }
+            to { box-shadow: 0 0 30px #00ff88, 0 0 40px #00ff88, inset 0 0 30px rgba(0, 255, 136, 0.2); }
+        }
+
+        .floating-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .cash-icon {
+            background: linear-gradient(45deg, #00ff88, #00cc6a);
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1rem;
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.5);
+        }
+
+        .samsung-icon {
+            background: linear-gradient(45deg, #00bfff, #0099cc);
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1rem;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.5);
+        }
+
+        .bills-icon {
+            background: linear-gradient(45deg, #9d4edd, #7b2cbf);
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1rem;
+            box-shadow: 0 0 30px rgba(157, 78, 221, 0.5);
+        }
+
+        .seniors-icon {
+            background: linear-gradient(45deg, #ff6b35, #cc5529);
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin: 0 auto 1rem;
+            box-shadow: 0 0 30px rgba(255, 107, 53, 0.5);
+        }
+
+        .live-indicator {
+            width: 12px;
+            height: 12px;
+            background: #00ff88;
+            border-radius: 50%;
+            animation: live-pulse 1s infinite;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 10px #00ff88;
+        }
+
+        @keyframes live-pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.7; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .transaction-ticker {
+            background: rgba(0, 0, 0, 0.8);
+            border: 1px solid #00ff88;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+            max-height: 200px;
+            overflow-y: auto;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+
+        .transaction-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+            animation: fadeInUp 0.5s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 60px;
+            height: 30px;
+            background: #333;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: background 0.3s;
+            border: 2px solid #00ff88;
+            box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+        }
+
+        .toggle-switch.active {
+            background: linear-gradient(45deg, #00ff88, #00cc6a);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.6);
+        }
+
+        .toggle-slider {
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: 22px;
+            height: 22px;
+            background: white;
+            border-radius: 50%;
+            transition: transform 0.3s;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .toggle-switch.active .toggle-slider {
+            transform: translateX(26px);
+        }
+
+        .notification-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff4757;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .apply-btn {
+            background: linear-gradient(45deg, #00ff88, #00cc6a);
+            border: none;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 255, 136, 0.4);
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 255, 136, 0.6);
+            text-decoration: none;
+            color: white;
+        }
+
+        .apply-btn-blue {
+            background: linear-gradient(45deg, #00bfff, #0099cc);
+            box-shadow: 0 5px 15px rgba(0, 191, 255, 0.4);
+        }
+
+        .apply-btn-blue:hover {
+            box-shadow: 0 8px 25px rgba(0, 191, 255, 0.6);
+        }
+
+        .apply-btn-purple {
+            background: linear-gradient(45deg, #9d4edd, #7b2cbf);
+            box-shadow: 0 5px 15px rgba(157, 78, 221, 0.4);
+        }
+
+        .apply-btn-purple:hover {
+            box-shadow: 0 8px 25px rgba(157, 78, 221, 0.6);
+        }
+
+        .apply-btn-orange {
+            background: linear-gradient(45deg, #ff6b35, #cc5529);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+        }
+
+        .apply-btn-orange:hover {
+            box-shadow: 0 8px 25px rgba(255, 107, 53, 0.6);
+        }
+
+        .review-notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.9);
+            border: 2px solid #00ff88;
+            border-radius: 10px;
+            padding: 15px;
+            color: white;
+            max-width: 300px;
+            z-index: 1000;
+            animation: slideInRight 0.5s ease-out;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+
+        @keyframes slideInRight {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        .orbitron {
+            font-family: 'Orbitron', monospace;
+        }
+
+        .star-rating {
+            color: #ffd700;
+            margin: 0 5px;
+        }
+
+        .success-rate {
+            background: linear-gradient(45deg, #00ff88, #00cc6a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="text-center py-8 relative">
+        <h1 class="text-6xl font-bold glow-text orbitron mb-4">OKWOW</h1>
+        <p class="text-xl text-gray-300 mb-6">All In One Rewards Platform</p>
+        
+        <!-- Live Status Toggle -->
+        <div class="flex items-center justify-center mb-6">
+            <span class="text-white mr-4 orbitron">LIVE STATUS:</span>
+            <div class="toggle-switch active" id="liveToggle">
+                <div class="toggle-slider"></div>
+            </div>
+            <span class="text-green-400 ml-4 orbitron font-bold">ONLINE</span>
+            <div class="live-indicator ml-2"></div>
+        </div>
+
+        <!-- Live Transaction Ticker -->
+        <div class="transaction-ticker mx-auto max-w-4xl">
+            <h3 class="text-lg font-bold text-green-400 mb-3 orbitron">
+                <i class="fas fa-chart-line mr-2"></i>LIVE TRANSACTIONS
+            </h3>
+            <div id="transactionList">
+                <!-- Transactions will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Offers Grid -->
+    <div class="container mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            
+            <!-- Cash App $650 Offer -->
+            <div class="bg-black bg-opacity-50 p-8 rounded-lg neon-border floating-animation relative">
+                <div class="notification-badge">NEW</div>
+                <div class="cash-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h2 class="text-3xl font-bold glow-text text-center mb-4 orbitron">CASH APP</h2>
+                <div class="text-center mb-6">
+                    <span class="text-5xl font-bold glow-text">$1000</span>
+                    <p class="text-gray-300 mt-2">Instant Cash Reward</p>
+                </div>
+                <div class="mb-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Success Rate:</span>
+                        <span class="success-rate text-xl">94.7%</span>
+                    </div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Processing Time:</span>
+                        <span class="text-green-400">2-5 Minutes</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-gray-400">Reviews:</span>
+                        <div class="star-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="text-white ml-2">4.9/5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="https://smrturl.co/a/s6c26ad16d8/15082?s1=Ahad" class="apply-btn">
+                        <i class="fas fa-rocket mr-2"></i>CLAIM NOW
+                    </a>
+                </div>
+            </div>
+
+            <!-- Cash Bills $500 Offer -->
+            <div class="bg-black bg-opacity-50 p-8 rounded-lg neon-border-purple floating-animation relative">
+                <div class="notification-badge">HOT</div>
+                <div class="bills-icon">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                </div>
+                <h2 class="text-3xl font-bold glow-text-purple text-center mb-4 orbitron">CASH BILLS</h2>
+                <div class="text-center mb-6">
+                    <span class="text-5xl font-bold glow-text-purple">$500</span>
+                    <p class="text-gray-300 mt-2">Bill Payment Assistance</p>
+                </div>
+                <div class="mb-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Success Rate:</span>
+                        <span class="success-rate text-xl">91.3%</span>
+                    </div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Processing Time:</span>
+                        <span class="text-green-400">1-3 Hours</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-gray-400">Reviews:</span>
+                        <div class="star-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="text-white ml-2">4.7/5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="https://smrturl.co/a/s6c26ad16d8/91?s1=Shakil" class="apply-btn apply-btn-purple">
+                        <i class="fas fa-bolt mr-2"></i>APPLY NOW
+                    </a>
+                </div>
+            </div>
+
+            <!-- Samsung $1000 Offer -->
+            <div class="bg-black bg-opacity-50 p-8 rounded-lg neon-border-blue floating-animation relative">
+                <div class="notification-badge">VIP</div>
+                <div class="samsung-icon">
+                    <i class="fas fa-tablet-alt"></i>
+                </div>
+                <h2 class="text-3xl font-bold glow-text-blue text-center mb-4 orbitron">SAMSUNG</h2>
+                <div class="text-center mb-6">
+                    <span class="text-5xl font-bold glow-text-blue">$1000</span>
+                    <p class="text-gray-300 mt-2">Premium Device Reward</p>
+                </div>
+                <div class="mb-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Success Rate:</span>
+                        <span class="success-rate text-xl">96.1%</span>
+                    </div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Processing Time:</span>
+                        <span class="text-green-400">30 Minutes</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-gray-400">Reviews:</span>
+                        <div class="star-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="text-white ml-2">4.8/5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="https://smrturl.co/a/s6c26ad16d8/15082?s1=Riju" class="apply-btn apply-btn-blue">
+                        <i class="fas fa-gift mr-2"></i>GET REWARD
+                    </a>
+                </div>
+            </div>
+
+            <!-- For Seniors $500 Offer -->
+            <div class="bg-black bg-opacity-50 p-8 rounded-lg neon-border-orange floating-animation relative">
+                <div class="notification-badge">65+</div>
+                <div class="seniors-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h2 class="text-3xl font-bold glow-text-orange text-center mb-4 orbitron">FOR SENIORS</h2>
+                <div class="text-center mb-6">
+                    <span class="text-5xl font-bold glow-text-orange">$500</span>
+                    <p class="text-gray-300 mt-2">Senior Citizen Benefit</p>
+                </div>
+                <div class="mb-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Success Rate:</span>
+                        <span class="success-rate text-xl">98.2%</span>
+                    </div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-400">Processing Time:</span>
+                        <span class="text-green-400">15 Minutes</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-gray-400">Reviews:</span>
+                        <div class="star-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="text-white ml-2">5.0/5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="https://smrturl.co/a/s6c26ad16d8/16067?s1=ARB" class="apply-btn apply-btn-orange">
+                        <i class="fas fa-hand-holding-heart mr-2"></i>CLAIM BENEFIT
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="text-center mt-16 mb-8">
+            <h2 class="text-4xl font-bold glow-text mb-8 orbitron">PLATFORM STATISTICS</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="bg-black bg-opacity-50 p-6 rounded-lg neon-border">
+                    <div class="text-3xl font-bold glow-text mb-2 orbitron">12,847</div>
+                    <div class="text-gray-400">Active Users</div>
+                </div>
+                <div class="bg-black bg-opacity-50 p-6 rounded-lg neon-border-blue">
+                    <div class="text-3xl font-bold glow-text-blue mb-2 orbitron">$2.4M</div>
+                    <div class="text-gray-400">Rewards Paid</div>
+                </div>
+                <div class="bg-black bg-opacity-50 p-6 rounded-lg neon-border-purple">
+                    <div class="text-3xl font-bold glow-text-purple mb-2 orbitron">95.7%</div>
+                    <div class="text-gray-400">Success Rate</div>
+                </div>
+                <div class="bg-black bg-opacity-50 p-6 rounded-lg neon-border-orange">
+                    <div class="text-3xl font-bold glow-text-orange mb-2 orbitron">24/7</div>
+                    <div class="text-gray-400">Support</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center py-8 border-t border-gray-700 mt-16">
+            <p class="text-gray-400 mb-4">© 2024 OkWow. All rights reserved.</p>
+            <p class="text-sm text-gray-500">Secure • Verified • Trusted Platform</p>
+        </div>
+    </div>
+
+    <!-- Review Notification -->
+    <div class="review-notification" id="reviewNotification" style="display: none;">
+        <div class="flex items-start">
+            <i class="fas fa-star text-yellow-400 mr-3 mt-1"></i>
+            <div>
+                <div class="font-bold text-green-400 mb-1">New Review!</div>
+                <div class="text-sm" id="reviewText"></div>
+                <div class="text-xs text-gray-400 mt-1" id="reviewTime"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Live Transaction Data
+        const transactions = [
+            { user: "Sarah M.", offer: "Cash App $1000", status: "Approved", time: "2 min ago", amount: "$1000" },
+            { user: "Mike T.", offer: "Samsung $1000", status: "Processing", time: "5 min ago", amount: "$1000" },
+            { user: "Linda K.", offer: "For Seniors $500", status: "Completed", time: "8 min ago", amount: "$500" },
+            { user: "David R.", offer: "Cash Bills $500", status: "Approved", time: "12 min ago", amount: "$500" },
+            { user: "Emma W.", offer: "Cash App $1000", status: "Completed", time: "15 min ago", amount: "$1000" },
+            { user: "Robert J.", offer: "Samsung $1000", status: "Processing", time: "18 min ago", amount: "$1000" }
+        ];
+
+        // Reviews data
+        const reviews = [
+            { name: "Jennifer L.", text: "Amazing! Got my $1000 Cash App reward in just 3 minutes!", rating: 5 },
+            { name: "Michael D.", text: "Samsung offer worked perfectly. Highly recommended!", rating: 5 },
+            { name: "Patricia S.", text: "Senior benefit was exactly what I needed. Thank you!", rating: 5 },
+            { name: "James W.", text: "Cash Bills helped with my utilities. Great service!", rating: 4 },
+            { name: "Mary C.", text: "Fast processing and genuine rewards. Love this platform!", rating: 5 }
+        ];
+
+        // Populate transaction list
+        function populateTransactions() {
+            const transactionList = document.getElementById('transactionList');
+            transactionList.innerHTML = '';
+            
+            transactions.forEach(transaction => {
+                const statusColor = transaction.status === 'Completed' ? 'text-green-400' : 
+                                  transaction.status === 'Approved' ? 'text-blue-400' : 'text-yellow-400';
+                
+                const transactionItem = document.createElement('div');
+                transactionItem.className = 'transaction-item';
+                transactionItem.innerHTML = `
+                    <div>
+                        <span class="text-white font-semibold">${transaction.user}</span>
+                        <span class="text-gray-400 ml-2">${transaction.offer}</span>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-green-400 font-bold">${transaction.amount}</div>
+                        <div class="${statusColor} text-sm">${transaction.status}</div>
+                    </div>
+                `;
+                transactionList.appendChild(transactionItem);
+            });
+        }
+
+        // Toggle live status
+        document.getElementById('liveToggle').addEventListener('click', function() {
+            this.classList.toggle('active');
+            const statusText = this.nextElementSibling;
+            const indicator = statusText.nextElementSibling;
+            
+            if (this.classList.contains('active')) {
+                statusText.textContent = 'ONLINE';
+                statusText.className = 'text-green-400 ml-4 orbitron font-bold';
+                indicator.style.display = 'inline-block';
+            } else {
+                statusText.textContent = 'OFFLINE';
+                statusText.className = 'text-red-400 ml-4 orbitron font-bold';
+                indicator.style.display = 'none';
+            }
+        });
+
+        // Show review notifications
+        function showReviewNotification() {
+            const notification = document.getElementById('reviewNotification');
+            const reviewText = document.getElementById('reviewText');
+            const reviewTime = document.getElementById('reviewTime');
+            
+            const randomReview = reviews[Math.floor(Math.random() * reviews.length)];
+            
+            reviewText.textContent = `"${randomReview.text}" - ${randomReview.name}`;
+            reviewTime.textContent = 'Just now';
+            
+            notification.style.display = 'block';
+            
+            setTimeout(() => {
+                notification.style.display = 'none';
+            }, 5000);
+        }
+
+        // Update transactions periodically
+        function updateTransactions() {
+            const users = ["Alex M.", "Chris B.", "Jordan P.", "Taylor R.", "Casey L.", "Morgan K."];
+            const offers = ["Cash App $1000", "Samsung $1000", "Cash Bills $500", "For Seniors $500"];
+            const statuses = ["Approved", "Processing", "Completed"];
+            const amounts = ["$1000", "$1000", "$500", "$500"];
+            
+            const newTransaction = {
+                user: users[Math.floor(Math.random() * users.length)],
+                offer: offers[Math.floor(Math.random() * offers.length)],
+                status: statuses[Math.floor(Math.random() * statuses.length)],
+                time: "Just now",
+                amount: amounts[Math.floor(Math.random() * amounts.length)]
+            };
+            
+            transactions.unshift(newTransaction);
+            if (transactions.length > 6) {
+                transactions.pop();
+            }
+            
+            populateTransactions();
+        }
+
+        // Initialize
+        populateTransactions();
+        
+        // Set intervals for dynamic updates
+        setInterval(updateTransactions, 15000); // Update transactions every 15 seconds
+        setInterval(showReviewNotification, 20000); // Show review every 20 seconds
+        
+        // Show initial review notification after 3 seconds
+        setTimeout(showReviewNotification, 3000);
+    </script>
+</body>
+</html>
